@@ -1,0 +1,109 @@
+@charset "utf-8";
+
+/* This is all shared*/
+body{
+	
+	background-color: #361240;
+}
+.dropdown{
+	display:;
+	text-align:center;
+}
+.dropdown button{
+	font-family:Quicksand, Arimo, "Liberation Serif", Times, "Times New Roman", "serif";
+	background-color: #F2AF5C;
+	color: black;
+	padding: 10px 15px;
+	border:none;
+	cursor:pointer;
+	
+}
+.dropdown a{
+	display: block;
+	color:black;
+	text-decoration: none;
+	padding:10px 15px;
+		
+}
+.dropdown .pages{
+	display:none;
+	position:absolute;
+	background-color: aliceblue;
+	min-width:100px;
+	box-shadow: 2px 2px 5px black;
+}
+.dropdown:hover .pages{
+	display: block;
+	text-align:center;
+	margin-left: 44.5em;
+}
+
+.dropdown:hover button{
+	background-color:aliceblue;
+}
+.dropdown a:hover{
+	background-color:#F2AF5C;
+}
+#Companyname{
+	font-family: Arimo, Quicksand, "Liberation Serif", Times, "Times New Roman", "serif";
+	background-color: #F29D35;
+	text-align: center;
+	border-style:solid;
+	
+}
+/* This is all for the Index Page*/
+#motto{
+	font-family:Quicksand, Arimo, "Liberation Serif", Times, "Times New Roman", "serif";
+	background-color: #F29D35;
+	text-align: center;
+	border-style:solid;
+	border-radius:15em;
+	
+}
+#companylogo{
+	margin-left: 50em;
+
+}
+#salespitch{
+	font-family:Quicksand, Arimo, "Liberation Serif", Times, "Times New Roman", "serif";
+	background-color: #5F3073;
+	text-align: center;
+	border-style:solid;
+	border-radius:2em;
+	color:slategray;
+	text-shadow: .001em .2em .08em black
+	
+}
+#footerinfo{
+	background-color:#110A40;
+	text-align: center;
+	border-style:solid;
+	border-radius 3em;
+	color: orange
+}
+#servicesbar{
+	background-color: #F29D35;
+		text-align: center;
+	text-align: center;
+	border-style:solid;
+	border-radius:15em;
+}
+#services{
+	background-color:#5F3073;
+	color:slategray;
+	text-align: center;
+	text-align: center;
+	border-style:solid;
+	border-radius:15em;
+	text-shadow: .005em .2em .08em black;
+}
+
+
+/* This is for accolades*/
+#accoladesbanner{
+	font-family:Quicksand, Arimo, "Liberation Serif", Times, "Times New Roman", "serif";
+	background-color:#F29D35;
+	text-align: center;
+	border-style:solid;
+	border-radius:15em;
+}
